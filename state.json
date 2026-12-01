@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-11-26T10:55:38.989142+00:00",
-  "last_calendar_fetch": "2026-11-30T15:58:58.839225+00:00",
+  "last_calendar_fetch": "2026-12-01T06:39:39.996467+00:00",
   "calendar_cache": [
     {
       "title": "OPEC-JMMC Meetings",
@@ -20,6 +20,14 @@
     {
       "title": "OPEC Meetings",
       "country": "All",
+      "date": "2026-11-29T06:15:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Spanish Parliamentary Election",
+      "country": "EUR",
       "date": "2026-11-29T06:15:00-05:00",
       "impact": "Medium",
       "forecast": "",
@@ -230,7 +238,7 @@
       "country": "JPY",
       "date": "2026-11-30T18:50:00-05:00",
       "impact": "Low",
-      "forecast": "4.3%",
+      "forecast": "4.2%",
       "previous": "1.6%"
     },
     {
@@ -238,7 +246,7 @@
       "country": "GBP",
       "date": "2026-11-30T19:01:00-05:00",
       "impact": "Low",
-      "forecast": "2.4%",
+      "forecast": "2.3%",
       "previous": "2.1%"
     },
     {
@@ -246,7 +254,7 @@
       "country": "AUD",
       "date": "2026-11-30T19:30:00-05:00",
       "impact": "Low",
-      "forecast": "-3.7%",
+      "forecast": "-3.8%",
       "previous": "5.1%"
     },
     {
@@ -254,7 +262,7 @@
       "country": "AUD",
       "date": "2026-11-30T19:30:00-05:00",
       "impact": "Low",
-      "forecast": "-25.2B",
+      "forecast": "-25.5B",
       "previous": "-27.2B"
     },
     {
@@ -270,7 +278,7 @@
       "country": "CNY",
       "date": "2026-11-30T20:45:00-05:00",
       "impact": "Low",
-      "forecast": "51.5",
+      "forecast": "51.4",
       "previous": "52.0"
     },
     {
@@ -294,7 +302,7 @@
       "country": "CHF",
       "date": "2026-12-01T02:30:00-05:00",
       "impact": "Low",
-      "forecast": "1.3%",
+      "forecast": "1.8%",
       "previous": "1.6%"
     },
     {
@@ -318,7 +326,7 @@
       "country": "CHF",
       "date": "2026-12-01T03:30:00-05:00",
       "impact": "Low",
-      "forecast": "56.4",
+      "forecast": "56.2",
       "previous": "56.7"
     },
     {
@@ -326,7 +334,7 @@
       "country": "EUR",
       "date": "2026-12-01T03:45:00-05:00",
       "impact": "Low",
-      "forecast": "49.9",
+      "forecast": "50.0",
       "previous": "49.4"
     },
     {
@@ -334,7 +342,7 @@
       "country": "EUR",
       "date": "2026-12-01T03:50:00-05:00",
       "impact": "Low",
-      "forecast": "48.0",
+      "forecast": "47.9",
       "previous": "47.9"
     },
     {
@@ -414,7 +422,7 @@
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "previous": "55.5"
     },
     {
@@ -422,7 +430,7 @@
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "previous": "7.52M"
     },
     {
@@ -430,7 +438,7 @@
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "0.8%",
+      "forecast": "0.7%",
       "previous": "-1.9%"
     },
     {
@@ -446,7 +454,7 @@
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
       "impact": "Low",
-      "forecast": "71.1",
+      "forecast": "71.4",
       "previous": "75.2"
     },
     {
@@ -462,7 +470,7 @@
       "country": "USD",
       "date": "2026-12-01T10:15:00-05:00",
       "impact": "Low",
-      "forecast": "15.7M",
+      "forecast": "15.8M",
       "previous": "15.5M"
     },
     {
@@ -494,7 +502,7 @@
       "country": "NZD",
       "date": "2026-12-01T16:45:00-05:00",
       "impact": "Low",
-      "forecast": "3.5%",
+      "forecast": "3.1%",
       "previous": "-9.0%"
     },
     {
@@ -518,7 +526,7 @@
       "country": "JPY",
       "date": "2026-12-02T00:00:00-05:00",
       "impact": "Low",
-      "forecast": "34.7",
+      "forecast": "34.6",
       "previous": "35.0"
     },
     {
@@ -526,7 +534,7 @@
       "country": "CHF",
       "date": "2026-12-02T02:30:00-05:00",
       "impact": "High",
-      "forecast": "-0.3%",
+      "forecast": "-0.2%",
       "previous": "0.2%"
     },
     {
@@ -542,7 +550,7 @@
       "country": "EUR",
       "date": "2026-12-02T03:00:00-05:00",
       "impact": "Low",
-      "forecast": "-4.8K",
+      "forecast": "14.2K",
       "previous": "43.1K"
     },
     {
@@ -606,7 +614,7 @@
       "country": "AUD",
       "date": "2026-12-02T19:30:00-05:00",
       "impact": "Low",
-      "forecast": "1.52B",
+      "forecast": "1.55B",
       "previous": "2.83B"
     },
     {
@@ -614,7 +622,7 @@
       "country": "CNY",
       "date": "2026-12-02T20:45:00-05:00",
       "impact": "Low",
-      "forecast": "50.5",
+      "forecast": "50.7",
       "previous": "50.8"
     },
     {
@@ -630,7 +638,7 @@
       "country": "EUR",
       "date": "2026-12-03T03:15:00-05:00",
       "impact": "Low",
-      "forecast": "56.0",
+      "forecast": "56.1",
       "previous": "57.2"
     },
     {
@@ -638,7 +646,7 @@
       "country": "EUR",
       "date": "2026-12-03T03:45:00-05:00",
       "impact": "Low",
-      "forecast": "51.6",
+      "forecast": "51.8",
       "previous": "52.0"
     },
     {
@@ -686,7 +694,7 @@
       "country": "EUR",
       "date": "2026-12-03T05:00:00-05:00",
       "impact": "Low",
-      "forecast": "1.4%",
+      "forecast": "1.5%",
       "previous": "2.5%"
     },
     {
@@ -710,7 +718,7 @@
       "country": "CAD",
       "date": "2026-12-03T08:30:00-05:00",
       "impact": "Low",
-      "forecast": "1.1%",
+      "forecast": "-0.3%",
       "previous": "1.0%"
     },
     {
@@ -718,7 +726,7 @@
       "country": "USD",
       "date": "2026-12-03T08:30:00-05:00",
       "impact": "Low",
-      "forecast": "188K",
+      "forecast": "190K",
       "previous": "189K"
     },
     {
@@ -726,7 +734,7 @@
       "country": "USD",
       "date": "2026-12-03T09:45:00-05:00",
       "impact": "Low",
-      "forecast": "54.7",
+      "forecast": "54.8",
       "previous": "54.7"
     },
     {
@@ -758,7 +766,7 @@
       "country": "EUR",
       "date": "2026-12-04T02:45:00-05:00",
       "impact": "Low",
-      "forecast": "0.3%",
+      "forecast": "0.2%",
       "previous": "-0.5%"
     },
     {
@@ -766,7 +774,7 @@
       "country": "GBP",
       "date": "2026-12-04T04:30:00-05:00",
       "impact": "Low",
-      "forecast": "44.3",
+      "forecast": "44.2",
       "previous": "43.6"
     },
     {
@@ -782,7 +790,7 @@
       "country": "EUR",
       "date": "2026-12-04T05:00:00-05:00",
       "impact": "Low",
-      "forecast": "0.4%",
+      "forecast": "0.3%",
       "previous": "-0.7%"
     },
     {
@@ -790,7 +798,7 @@
       "country": "CAD",
       "date": "2026-12-04T08:30:00-05:00",
       "impact": "High",
-      "forecast": "20.3K",
+      "forecast": "19.2K",
       "previous": "-4.7K"
     },
     {
@@ -814,7 +822,7 @@
       "country": "USD",
       "date": "2026-12-04T08:30:00-05:00",
       "impact": "High",
-      "forecast": "92K",
+      "forecast": "94K",
       "previous": "165K"
     },
     {
@@ -824,6 +832,14 @@
       "impact": "High",
       "forecast": "4.1%",
       "previous": "4.1%"
+    },
+    {
+      "title": "German Buba President Nagel Speaks",
+      "country": "EUR",
+      "date": "2026-12-04T09:30:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "Ivey PMI",
@@ -838,7 +854,7 @@
       "country": "USD",
       "date": "2026-12-04T10:00:00-05:00",
       "impact": "Medium",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "previous": "51.0"
     },
     {
@@ -848,28 +864,20 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "4.3%"
-    },
-    {
-      "title": "German Buba President Nagel Speaks",
-      "country": "EUR",
-      "date": "2026-12-04T10:30:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
     }
   ],
   "processed_events": [],
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-11-30T15:58:58.220041+00:00",
-        "price": 3670.570068
+        "t": "2026-12-01T06:39:39.483247+00:00",
+        "price": 3663.300049
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-11-30T15:58:58.220041+00:00",
-        "price": 43.345001
+        "t": "2026-12-01T06:39:39.483247+00:00",
+        "price": 43.752998
       }
     ]
   }
