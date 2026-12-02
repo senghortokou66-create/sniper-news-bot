@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-11-26T10:55:38.989142+00:00",
-  "last_calendar_fetch": "2026-12-01T06:39:39.996467+00:00",
+  "last_calendar_fetch": "2026-12-02T03:37:56.328285+00:00",
   "calendar_cache": [
     {
       "title": "OPEC-JMMC Meetings",
@@ -402,6 +402,14 @@
       "previous": ""
     },
     {
+      "title": "GDT Price Index",
+      "country": "NZD",
+      "date": "2026-12-01T09:13:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.0%"
+    },
+    {
       "title": "Manufacturing PMI",
       "country": "CAD",
       "date": "2026-12-01T09:30:00-05:00",
@@ -460,7 +468,7 @@
     {
       "title": "RCM/TIPP Economic Optimism",
       "country": "USD",
-      "date": "2026-12-01T10:10:00-05:00",
+      "date": "2026-12-01T10:02:00-05:00",
       "impact": "Low",
       "forecast": "49.3",
       "previous": "48.5"
@@ -472,14 +480,6 @@
       "impact": "Low",
       "forecast": "15.8M",
       "previous": "15.5M"
-    },
-    {
-      "title": "GDT Price Index",
-      "country": "NZD",
-      "date": "2026-12-01T10:50:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.0%"
     },
     {
       "title": "API Weekly Statistical Bulletin",
@@ -598,7 +598,7 @@
       "country": "USD",
       "date": "2026-12-02T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "1.0M",
       "previous": "1.1M"
     },
     {
@@ -726,7 +726,7 @@
       "country": "USD",
       "date": "2026-12-03T08:30:00-05:00",
       "impact": "Low",
-      "forecast": "190K",
+      "forecast": "192K",
       "previous": "189K"
     },
     {
@@ -734,7 +734,7 @@
       "country": "USD",
       "date": "2026-12-03T09:45:00-05:00",
       "impact": "Low",
-      "forecast": "54.8",
+      "forecast": "54.7",
       "previous": "54.7"
     },
     {
@@ -758,7 +758,7 @@
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-21B",
       "previous": "-24B"
     },
     {
@@ -822,7 +822,7 @@
       "country": "USD",
       "date": "2026-12-04T08:30:00-05:00",
       "impact": "High",
-      "forecast": "94K",
+      "forecast": "92K",
       "previous": "165K"
     },
     {
@@ -870,14 +870,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-01T06:39:39.483247+00:00",
-        "price": 3663.300049
+        "t": "2026-12-02T03:37:55.617041+00:00",
+        "price": 3574.98999
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-01T06:39:39.483247+00:00",
-        "price": 43.752998
+        "t": "2026-12-02T03:37:55.617041+00:00",
+        "price": 42.433498
       }
     ]
   }
