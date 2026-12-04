@@ -6,8 +6,8 @@
   "RSAFS": "2026-05-01",
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
-  "last_heartbeat": "2026-11-26T10:55:38.989142+00:00",
-  "last_calendar_fetch": "2026-12-03T03:10:31.153624+00:00",
+  "last_heartbeat": "2026-12-04T04:19:43.108699+00:00",
+  "last_calendar_fetch": "2026-12-04T04:19:44.196387+00:00",
   "calendar_cache": [
     {
       "title": "OPEC-JMMC Meetings",
@@ -698,14 +698,6 @@
       "previous": "2.5%"
     },
     {
-      "title": "French 10-y Bond Auction",
-      "country": "EUR",
-      "date": "2026-12-03T05:18:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
-    },
-    {
       "title": "Challenger Job Cuts y/y",
       "country": "USD",
       "date": "2026-12-03T05:30:00-05:00",
@@ -870,14 +862,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-03T03:10:30.460689+00:00",
-        "price": 3671.199951
+        "t": "2026-12-04T04:19:43.505280+00:00",
+        "price": 3688.590088
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-03T03:10:30.460689+00:00",
-        "price": 45.869499
+        "t": "2026-12-04T04:19:43.505280+00:00",
+        "price": 44.552502
       }
     ]
   }
