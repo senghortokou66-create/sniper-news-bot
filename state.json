@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-04T04:19:43.108699+00:00",
-  "last_calendar_fetch": "2026-12-08T08:36:52.912812+00:00",
+  "last_calendar_fetch": "2026-12-08T20:53:56.604320+00:00",
   "calendar_cache": [
     {
       "title": "ANZ Job Advertisements m/m",
@@ -284,7 +284,7 @@
     {
       "title": "10-y Bond Auction",
       "country": "GBP",
-      "date": "2026-12-08T05:33:00-05:00",
+      "date": "2026-12-08T05:02:00-05:00",
       "impact": "Low",
       "forecast": "",
       "previous": "5.27|3.4"
@@ -300,18 +300,18 @@
     {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
-      "date": "2026-12-08T08:15:00-05:00",
+      "date": "2026-12-08T08:14:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": ""
+      "previous": "21.0K"
     },
     {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
-      "date": "2026-12-08T08:16:00-05:00",
+      "date": "2026-12-08T08:15:00-05:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "21.0K"
+      "previous": "16.5K"
     },
     {
       "title": "Trade Balance",
@@ -344,6 +344,14 @@
       "impact": "Low",
       "forecast": "-119.3B",
       "previous": "-105.0B"
+    },
+    {
+      "title": "Treasury Sec Bessent Speaks",
+      "country": "USD",
+      "date": "2026-12-08T09:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "10-y Bond Auction",
@@ -494,7 +502,7 @@
       "country": "USD",
       "date": "2026-12-09T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "1.5M",
       "previous": "3.3M"
     },
     {
@@ -670,7 +678,7 @@
       "country": "USD",
       "date": "2026-12-10T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "-27B",
       "previous": "-24B"
     },
     {
@@ -846,14 +854,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-08T08:36:52.620965+00:00",
-        "price": 3781.360107
+        "t": "2026-12-08T20:53:55.554176+00:00",
+        "price": 3764.600098
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-08T08:36:52.620965+00:00",
-        "price": 45.813499
+        "t": "2026-12-08T20:53:55.554176+00:00",
+        "price": 45.181999
       }
     ]
   }
