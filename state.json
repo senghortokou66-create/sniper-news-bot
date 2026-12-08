@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-04T04:19:43.108699+00:00",
-  "last_calendar_fetch": "2026-12-07T23:39:50.306446+00:00",
+  "last_calendar_fetch": "2026-12-08T08:36:52.912812+00:00",
   "calendar_cache": [
     {
       "title": "ANZ Job Advertisements m/m",
@@ -204,7 +204,7 @@
     {
       "title": "Trade Balance",
       "country": "CNY",
-      "date": "2026-12-07T22:03:00-05:00",
+      "date": "2026-12-07T21:30:00-05:00",
       "impact": "Low",
       "forecast": "810B",
       "previous": "713B"
@@ -212,7 +212,7 @@
     {
       "title": "USD-Denominated Trade Balance",
       "country": "CNY",
-      "date": "2026-12-07T22:04:00-05:00",
+      "date": "2026-12-07T21:30:00-05:00",
       "impact": "Low",
       "forecast": "120.4B",
       "previous": "105.3B"
@@ -846,14 +846,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-07T23:39:49.728974+00:00",
-        "price": 3780.639893
+        "t": "2026-12-08T08:36:52.620965+00:00",
+        "price": 3781.360107
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-07T23:39:49.728974+00:00",
-        "price": 45.424
+        "t": "2026-12-08T08:36:52.620965+00:00",
+        "price": 45.813499
       }
     ]
   }
