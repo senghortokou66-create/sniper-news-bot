@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-04T04:19:43.108699+00:00",
-  "last_calendar_fetch": "2026-12-10T08:29:26.015332+00:00",
+  "last_calendar_fetch": "2026-12-11T01:55:44.734502+00:00",
   "calendar_cache": [
     {
       "title": "ANZ Job Advertisements m/m",
@@ -610,22 +610,6 @@
       "previous": ""
     },
     {
-      "title": "M2 Money Supply y/y",
-      "country": "CNY",
-      "date": "2026-12-10T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "7.1%",
-      "previous": "7.1%"
-    },
-    {
-      "title": "New Loans",
-      "country": "CNY",
-      "date": "2026-12-10T04:03:00-05:00",
-      "impact": "Low",
-      "forecast": "220B",
-      "previous": "-100B"
-    },
-    {
       "title": "Eurogroup Meetings",
       "country": "EUR",
       "date": "2026-12-10T05:15:00-05:00",
@@ -692,10 +676,18 @@
     {
       "title": "Federal Budget Balance",
       "country": "USD",
-      "date": "2026-12-10T14:00:00-05:00",
+      "date": "2026-12-10T13:58:00-05:00",
       "impact": "Low",
       "forecast": "-264.7B",
       "previous": "-404.1B"
+    },
+    {
+      "title": "Mid-Year Economic and Fiscal Outlook",
+      "country": "AUD",
+      "date": "2026-12-10T16:30:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
     },
     {
       "title": "BusinessNZ Manufacturing Index",
@@ -704,14 +696,6 @@
       "impact": "Low",
       "forecast": "",
       "previous": "54.9"
-    },
-    {
-      "title": "Mid-Year Economic and Fiscal Outlook",
-      "country": "AUD",
-      "date": "2026-12-10T19:03:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": ""
     },
     {
       "title": "GDP m/m",
@@ -776,6 +760,22 @@
       "impact": "Low",
       "forecast": "-0.2%",
       "previous": "1.2%"
+    },
+    {
+      "title": "M2 Money Supply y/y",
+      "country": "CNY",
+      "date": "2026-12-11T04:03:00-05:00",
+      "impact": "Low",
+      "forecast": "7.1%",
+      "previous": "7.1%"
+    },
+    {
+      "title": "New Loans",
+      "country": "CNY",
+      "date": "2026-12-11T04:03:00-05:00",
+      "impact": "Low",
+      "forecast": "220B",
+      "previous": "-100B"
     },
     {
       "title": "Consumer Inflation Expectations",
@@ -854,14 +854,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-09T19:16:56.128126+00:00",
-        "price": 3725.790039
+        "t": "2026-12-11T01:55:44.120963+00:00",
+        "price": 3657.199951
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-09T19:16:56.128126+00:00",
-        "price": 44.752499
+        "t": "2026-12-11T01:55:44.120963+00:00",
+        "price": 42.762001
       }
     ]
   }
