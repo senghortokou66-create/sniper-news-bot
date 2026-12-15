@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-11T17:51:39.683753+00:00",
-  "last_calendar_fetch": "2026-12-14T23:13:46.387801+00:00",
+  "last_calendar_fetch": "2026-12-15T16:50:59.220518+00:00",
   "calendar_cache": [
     {
       "title": "BusinessNZ Services Index",
@@ -330,20 +330,20 @@
       "previous": "7.8"
     },
     {
+      "title": "GDT Price Index",
+      "country": "NZD",
+      "date": "2026-12-15T09:13:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-3.6%"
+    },
+    {
       "title": "FOMC Member Bowman Speaks",
       "country": "USD",
       "date": "2026-12-15T10:00:00-05:00",
       "impact": "Low",
       "forecast": "",
       "previous": ""
-    },
-    {
-      "title": "GDT Price Index",
-      "country": "NZD",
-      "date": "2026-12-15T10:50:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-3.6%"
     },
     {
       "title": "G20 Meetings",
@@ -670,7 +670,7 @@
       "country": "USD",
       "date": "2026-12-16T10:30:00-05:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "2.1M",
       "previous": "2.4M"
     },
     {
@@ -1062,14 +1062,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-14T23:13:46.170707+00:00",
-        "price": 3662.320068
+        "t": "2026-12-15T16:50:58.480113+00:00",
+        "price": 3696.449951
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-14T23:13:46.170707+00:00",
-        "price": 41.826
+        "t": "2026-12-15T16:50:58.480113+00:00",
+        "price": 42.855499
       }
     ]
   }
