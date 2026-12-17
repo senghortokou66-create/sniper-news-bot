@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-11T17:51:39.683753+00:00",
-  "last_calendar_fetch": "2026-12-17T13:48:42.202558+00:00",
+  "last_calendar_fetch": "2026-12-17T18:51:51.140748+00:00",
   "calendar_cache": [
     {
       "title": "BusinessNZ Services Index",
@@ -866,14 +866,6 @@
       "previous": ""
     },
     {
-      "title": "NHPI m/m",
-      "country": "CAD",
-      "date": "2026-12-17T09:35:00-05:00",
-      "impact": "Low",
-      "forecast": "-0.1%",
-      "previous": "-0.2%"
-    },
-    {
       "title": "Pending Home Sales m/m",
       "country": "USD",
       "date": "2026-12-17T10:00:00-05:00",
@@ -1070,14 +1062,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-17T13:48:41.543306+00:00",
-        "price": 3681.429932
+        "t": "2026-12-17T18:51:50.497741+00:00",
+        "price": 3707.72998
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-17T13:48:41.543306+00:00",
-        "price": 43.480499
+        "t": "2026-12-17T18:51:50.497741+00:00",
+        "price": 43.495998
       }
     ]
   }
