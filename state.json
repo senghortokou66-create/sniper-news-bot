@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-18T19:33:47.887970+00:00",
-  "last_calendar_fetch": "2026-12-22T01:44:40.542511+00:00",
+  "last_calendar_fetch": "2026-12-22T08:00:56.240586+00:00",
   "calendar_cache": [
     {
       "title": "Private Sector Credit m/m",
@@ -114,14 +114,6 @@
       "previous": "0.4%"
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-22T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%"
-    },
-    {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
       "date": "2026-12-22T08:15:00-05:00",
@@ -176,6 +168,14 @@
       "impact": "Low",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-23T02:02:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%"
     },
     {
       "title": "UBS Economic Expectations",
@@ -414,14 +414,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-22T01:44:40.105162+00:00",
-        "price": 3615.830078
+        "t": "2026-12-22T08:00:55.653124+00:00",
+        "price": 3593.51001
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-22T01:44:40.105162+00:00",
-        "price": 41.883999
+        "t": "2026-12-22T08:00:55.653124+00:00",
+        "price": 41.305
       }
     ]
   }
