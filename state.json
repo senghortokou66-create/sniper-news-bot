@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-18T19:33:47.887970+00:00",
-  "last_calendar_fetch": "2026-12-23T01:35:46.648284+00:00",
+  "last_calendar_fetch": "2026-12-23T07:52:38.732402+00:00",
   "calendar_cache": [
     {
       "title": "Private Sector Credit m/m",
@@ -178,14 +178,6 @@
       "previous": "1.8%"
     },
     {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-23T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%"
-    },
-    {
       "title": "UBS Economic Expectations",
       "country": "CHF",
       "date": "2026-12-23T04:00:00-05:00",
@@ -306,6 +298,14 @@
       "previous": ""
     },
     {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-24T02:02:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%"
+    },
+    {
       "title": "German Bank Holiday",
       "country": "EUR",
       "date": "2026-12-24T02:02:00-05:00",
@@ -422,22 +422,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-22T21:16:21.219749+00:00",
-        "price": 3599.77002
-      },
-      {
-        "t": "2026-12-23T01:35:46.262317+00:00",
-        "price": 3598.719971
+        "t": "2026-12-23T07:52:38.136403+00:00",
+        "price": 3608.709961
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-22T21:16:21.219749+00:00",
-        "price": 41.469002
-      },
-      {
-        "t": "2026-12-23T01:35:46.262317+00:00",
-        "price": 41.433498
+        "t": "2026-12-23T07:52:38.136403+00:00",
+        "price": 41.418499
       }
     ]
   }
