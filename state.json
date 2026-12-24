@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2026-12-18T19:33:47.887970+00:00",
-  "last_calendar_fetch": "2026-12-24T01:13:33.337027+00:00",
+  "last_calendar_fetch": "2026-12-24T07:29:38.680338+00:00",
   "calendar_cache": [
     {
       "title": "Private Sector Credit m/m",
@@ -300,18 +300,10 @@
     {
       "title": "BOJ Gov Ueda Speaks",
       "country": "JPY",
-      "date": "2026-12-23T20:05:00-05:00",
+      "date": "2026-12-23T22:44:00-05:00",
       "impact": "High",
       "forecast": "",
       "previous": ""
-    },
-    {
-      "title": "Foreign Direct Investment ytd/y",
-      "country": "CNY",
-      "date": "2026-12-24T02:02:00-05:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "-2.4%"
     },
     {
       "title": "German Bank Holiday",
@@ -378,6 +370,14 @@
       "previous": ""
     },
     {
+      "title": "Foreign Direct Investment ytd/y",
+      "country": "CNY",
+      "date": "2026-12-25T02:02:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.4%"
+    },
+    {
       "title": "German Bank Holiday",
       "country": "EUR",
       "date": "2026-12-25T02:02:00-05:00",
@@ -422,22 +422,14 @@
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2026-12-23T20:54:36.460722+00:00",
-        "price": 3619.47998
-      },
-      {
-        "t": "2026-12-24T01:13:32.869029+00:00",
-        "price": 3613.790039
+        "t": "2026-12-24T07:29:38.295538+00:00",
+        "price": 3654.070068
       }
     ],
     "XAGUSD": [
       {
-        "t": "2026-12-23T20:54:36.460722+00:00",
-        "price": 41.948502
-      },
-      {
-        "t": "2026-12-24T01:13:32.869029+00:00",
-        "price": 41.932999
+        "t": "2026-12-24T07:29:38.295538+00:00",
+        "price": 42.469501
       }
     ]
   }
