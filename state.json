@@ -7,7 +7,7 @@
   "PPIACO": "2026-05-01",
   "PCEPILFE": "2026-05-01",
   "last_heartbeat": "2027-01-01T22:15:53.465138+00:00",
-  "last_calendar_fetch": "2027-01-02T02:49:55.549095+00:00",
+  "last_calendar_fetch": "2027-01-02T09:59:38.247029+00:00",
   "calendar_cache": [
     {
       "title": "Bank Holiday",
@@ -312,27 +312,27 @@
       "impact": "Holiday",
       "forecast": "",
       "previous": ""
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2027-01-02T09:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": ""
     }
   ],
   "processed_events": [],
   "price_history": {
     "XAUUSD": [
       {
-        "t": "2027-01-01T22:15:53.883843+00:00",
-        "price": 3577.629883
-      },
-      {
-        "t": "2027-01-02T02:49:54.801896+00:00",
+        "t": "2027-01-02T09:59:38.107214+00:00",
         "price": 3577.629883
       }
     ],
     "XAGUSD": [
       {
-        "t": "2027-01-01T22:15:53.883843+00:00",
-        "price": 42.261501
-      },
-      {
-        "t": "2027-01-02T02:49:54.801896+00:00",
+        "t": "2027-01-02T09:59:38.107214+00:00",
         "price": 42.261501
       }
     ]
